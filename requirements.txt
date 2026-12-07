@@ -1,11 +1,13 @@
 faiss-cpu==1.9.0.post1
-langchain==1.4.3
+langchain-classic==1.0.8
 langchain-community==0.4.2
+langchain-text-splitters==1.2.0
 langsmith==0.14.1
 openai==1.57.0
+pillow==13.0.0
 pydantic==2.10.3
-PyPDF2==3.0.1
+pypdf==7.3.0
 python-dotenv==1.2.3
-streamlit==1.64.0
+streamlit==1.68.0
 streamlit-extras==0.5.0
 tiktoken==0.8.0

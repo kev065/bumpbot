@@ -14,9 +14,11 @@ BumpBot is an AI-powered chatbot designed to assist pregnant women by answering 
 - **Streamlit**: For the interactive web interface.
 - **LangChain**: For text processing and AI model orchestration.
 - **OpenAI**: For embedding generation and natural language understanding.
-- **PyPDF2**: For extracting content from the PDF knowledge base.
+- **pypdf**: For extracting content from the PDF knowledge base.
 
 ## Setup and Installation
+
+The pinned dependencies require Python 3.11 or later.
 
 1. Clone this repository:
 
